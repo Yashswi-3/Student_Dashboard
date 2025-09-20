@@ -1,0 +1,107 @@
+{
+  "roster": {
+    "GER-2509-A1-E-011": {
+      "name": "Paul Ebinezer. S",
+      "email": "paulebi22@gmail.com",
+      "tags": ""
+    },
+    "GER-2509-A1-E-012": {
+      "name": "Kiruba E",
+      "email": "kirubaviji2002@gmail.com",
+      "tags": ""
+    },
+    "GER-2509-A1-E-013": {
+      "name": "Nivetha.A",
+      "email": "aravindnivi53@gmail.com",
+      "tags": ""
+    },
+    "GER-2509-A1-E-014": {
+      "name": "Rusthin mary. A",
+      "email": "mrusthin@gmail.com",
+      "tags": ""
+    },
+    "GER-2509-A1-E-015": {
+      "name": "Sona veerkath",
+      "email": "sengeeveetha08@gmail.com",
+      "tags": ""
+    },
+    "GER-2509-A1-E-017": {
+      "name": "Dhivya. E",
+      "email": "dhivyaedisonsd@gmail.com",
+      "tags": ""
+    },
+    "GER-2509-A1-E-018": {
+      "name": "Roja R",
+      "email": "rojaganesh3021@gmail.com",
+      "tags": ""
+    },
+    "GER-2509-A1-E-019": {
+      "name": "DEEPA.P",
+      "email": "deepapalani894@gmail.com",
+      "tags": ""
+    },
+    "GER-2509-A1-E-020": {
+      "name": "Eniya sowmiya.N",
+      "email": "eniyasowmiyan@gmail.com",
+      "tags": ""
+    },
+    "GER-2509-A1-E-021": {
+      "name": "Suryaparkavi. V",
+      "email": "Suryavelmurugan99@gmail.com",
+      "tags": ""
+    },
+    "GER-2509-A1-E-022": {
+      "name": "Mathumitha.A",
+      "email": "mmathumitha085@gmail.com",
+      "tags": ""
+    },
+    "GER-2509-A1-E-023": {
+      "name": "Smitha Theresa Anthony Swamy",
+      "email": "smithatheresa@gmail.com",
+      "tags": ""
+    },
+    "GER-2509-A1-E-024": {
+      "name": "GAYATHRI",
+      "email": "lunagayu5@gmail.com",
+      "tags": ""
+    },
+    "GER-2509-A1-E-025": {
+      "name": "Dayana Devi Lessa",
+      "email": "nithikadevi@gmail.com",
+      "tags": ""
+    }
+  },
+  "sessions": {
+    "2025-09-20": {
+      "files": {
+        "attendance": "participants_82768778825_2025_09_18.csv",
+        "speaking": "GMT20250918-152232_Recording.transcript.vtt"
+      },
+      "data": {
+        "attendance": {},
+        "speaking": {
+          "Rusthin": 100.0,
+          "Roja": 25.551470588235293,
+          "Sona": 45.955882352941174,
+          "Smitha": 13.051470588235295
+        }
+      }
+    }
+  },
+  "settings": {
+    "weights": {
+      "attendance": 40,
+      "speaking": 30,
+      "test": 30,
+      "other": 0
+    },
+    "missing_data_policy": "strict",
+    "attendance_smoothing": {
+      "enabled": true,
+      "window": 5
+    },
+    "attendance_metric": "duration"
+  },
+  "mappings": {},
+  "audit_log": []
+}
